@@ -1,0 +1,131 @@
+<h1>Main heading element</h1>
+
+<p>I am a paragraph element.</p>
+
+<html>
+  <body>
+    <main>
+      <h1>CatPhotoApp</h1>
+      <!-- TODO: Add link to cat photos> -->
+      <h2>Cat Photos</h2>
+      <p>Everyone loves cute cats online!</p>
+      <p>
+        See more
+        <a href="https://freecatphotoapp.com">cat photos</a>
+        in our gallery.
+      </p>
+      <img
+        src="https://cdn.freecodecamp.org/curriculum/cat-photo-app/relaxing-cat.jpg"
+        alt="A cute orange cat lying on its back"
+      />
+    </main>
+  </body>
+</html>
+
+<p>making cute cats the anchor</p>
+<p></p>
+<p>adding target="_blank" attribute before cat photos to open in new tab</p>
+<p>remove the comment since we have the link</p>
+<p>turn the image into link</p>
+<p>addind section element to h2, p and a element</p>
+<p>add new section</p>
+<p>add h2, h3 , and unordered list (ul) element</p>
+<p>under ul add a list (li) , add a new image after this</p>
+<p>
+  add figure element between the image, then add figcaption to describe the
+  image
+</p>
+<p>
+  add em element to create emphasis, add this to word love on the figcaption
+</p>
+<p>add h3 after figure element, then below add ordered list (ol)</p>
+<p>
+  add another fig element, add an image to it and a figcaption to the image, add
+  strong element to the figcaption "hate"
+</p>
+<p>
+  add footer element after the main, nest p element to it, Turn freeCodeCamp.org
+  to a link by enclosing in a element
+</p>
+<p>
+  add head element before body element, some important info needs to go to head
+  element within a title elemnt that is within head element
+</p>
+<p>add the lang with en element to indicate lang type is english</p>
+<p>add the declaration string</p>
+<p>
+  add browser behaviour by adding meta element inside the head with a charset
+  attibute set to <utf-8></utf-8> , nb meta element is a void element
+</p>
+
+"<h3> Actual Starts Here </h3>"
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"
+    <title>CatPhotoApp</title>
+  </head>
+  <body>
+    <main>
+      <h1>CatPhotoApp</h1>
+      <section>
+        <h2>Cat Photos</h2>
+        <p>
+          Everyone loves
+          <a
+            href="https://cdn.freecodecamp.org/curriculum/cat-photo-app/running-cats.jpg"
+            >cute cats</a
+          >
+          online!
+        </p>
+        <p>
+          See more
+          <a href="https://freecatphotoapp.com" target="_blank">cat photos</a>
+          in our gallery.
+        </p>
+        <a href="https://freecatphotoapp.com">
+          <img
+            src="https://cdn.freecodecamp.org/curriculum/cat-photo-app/relaxing-cat.jpg"
+            alt="A cute orange cat lying on its back"
+          />
+        </a>
+      </section>
+      <section>
+        <h2>Cat Lists</h2>
+        <h3>Things Cats Love:</h3>
+        <ul>
+          <li>Catnip</li>
+          <li>Laser pointers</li>
+          <li>Lasagna</li>
+        </ul>
+        <figure>
+          <img
+            src="https://cdn.freecodecamp.org/curriculum/cat-photo-app/lasagna.jpg"
+            alt="A slice of lasagna on a plate."
+          />
+          <figcaption>Cats <em>love</em> lasagna.</figcaption>
+        </figure>
+        <h3>Top 3 things cats hate:</h3>
+        <ol>
+          <li>Flea Treatment</li>
+          <li>Thunder</li>
+          <li>Other cats</li>
+        </ol>
+        <figure>
+          <img
+            src="https://cdn.freecodecamp.org/curriculum/cat-photo-app/cats.jpg"
+            alt="Two tabby kittens sleeping together on a couch."
+          />
+          <figcaption>Cats <strong>hate</strong> other cats.</figcaption>
+        </figure>
+      </section>
+    </main>
+    <footer>
+      <p>
+        No Copyright -
+        <a href="https://www.freecodecamp.org">freeCodeCamp.org</a>
+      </p>
+    </footer>
+  </body>
+</html>
